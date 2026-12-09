@@ -7,7 +7,7 @@ export default function Artiste(): React.JSX.Element {
   const parcours = [
     {
       annee: "Prés.",
-      titre: "Licence Professionnelle en Génie Logiciel (L2)",
+      titre: "Licence Professionnelle en Génie Logiciel",
       sous: "Université de Kara"
     },
     {
